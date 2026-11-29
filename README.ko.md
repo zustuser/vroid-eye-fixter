@@ -22,7 +22,7 @@ MMD 월드 같은 애니메이션이 눈 본을 직접 움직이면 눈이 위�
 ## 설치
 **Unity Package Manager (git URL)**
 1. `Window → Package Manager → + → Add package from git URL...`
-2. `https://github.com/ssiloh/vroid-eye-fixter.git` 입력
+2. `https://github.com/zustuser/vroid-eye-fixter.git` 입력
 
 **직접 설치**
 이 레포를 내려받아 프로젝트의 `Packages/com.ssiloh.vroid-eye-fixter/`에 넣습니다.

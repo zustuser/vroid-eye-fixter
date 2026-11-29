@@ -22,7 +22,7 @@ VRChat's Eye Look now rotates the fix objects, and the real eye bones only follo
 ## Installation
 **Unity Package Manager (git URL)**
 1. `Window → Package Manager → + → Add package from git URL...`
-2. Enter `https://github.com/ssiloh/vroid-eye-fixter.git`
+2. Enter `https://github.com/zustuser/vroid-eye-fixter.git`
 
 **Manual**
 Download this repository and put the folder in your project's `Packages/` folder as `Packages/com.ssiloh.vroid-eye-fixter/`.

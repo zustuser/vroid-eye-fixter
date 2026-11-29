@@ -22,7 +22,7 @@
 ## 安装
 **Unity Package Manager（git URL）**
 1. `Window → Package Manager → + → Add package from git URL...`
-2. 输入 `https://github.com/ssiloh/vroid-eye-fixter.git`
+2. 输入 `https://github.com/zustuser/vroid-eye-fixter.git`
 
 **手动**
 下载本仓库，放到项目的 `Packages/com.ssiloh.vroid-eye-fixter/`。

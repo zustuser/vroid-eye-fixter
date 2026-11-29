@@ -22,7 +22,7 @@ MMDワールドなどのアニメーションが目のボーンを直接動か�
 ## インストール
 **Unity Package Manager(git URL)**
 1. `Window → Package Manager → + → Add package from git URL...`
-2. `https://github.com/ssiloh/vroid-eye-fixter.git` を入力
+2. `https://github.com/zustuser/vroid-eye-fixter.git` を入力
 
 **手動**
 このリポジトリをダウンロードし、プロジェクトの `Packages/com.ssiloh.vroid-eye-fixter/` に置きます。
