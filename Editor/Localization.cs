@@ -1,18 +1,18 @@
-// Copyright 2026 ssiloh
+// Copyright 2026 zustuser
 // Licensed under the Apache License, Version 2.0. See LICENSE in the package root.
 
 using System.Collections.Generic;
 using UnityEditor;
 using UnityEngine;
 
-namespace Ssiloh.VRoidEyeFixter
+namespace Zustuser.VRoidEyeFixter
 {
     public enum Lang { Korean = 0, Japanese = 1, English = 2, ChineseSimplified = 3 }
 
     /// <summary>표시 언어. 첫 실행 시 에디터 언어/OS 언어로 고르고, 선택은 EditorPrefs에 저장.</summary>
     public static class L
     {
-        const string PrefKey = "Ssiloh.VRoidEyeFixter.Language";
+        const string PrefKey = "Zustuser.VRoidEyeFixter.Language";
         public static readonly string[] LangNames = { "한국어", "日本語", "English", "简体中文" };
 
         public static Lang Current

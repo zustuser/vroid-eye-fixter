@@ -1,6 +1,6 @@
 {
-    "name": "Ssiloh.VRoidEyeFixter.Editor",
-    "rootNamespace": "Ssiloh.VRoidEyeFixter",
+    "name": "Zustuser.VRoidEyeFixter.Editor",
+    "rootNamespace": "Zustuser.VRoidEyeFixter",
     "references": [],
     "includePlatforms": [
         "Editor"

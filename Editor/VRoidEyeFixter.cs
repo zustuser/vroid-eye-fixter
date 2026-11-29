@@ -1,4 +1,4 @@
-// Copyright 2026 ssiloh
+// Copyright 2026 zustuser
 // Licensed under the Apache License, Version 2.0. See LICENSE in the package root.
 
 using System;
@@ -7,7 +7,7 @@ using UnityEngine;
 using UnityEngine.Animations;
 using VRC.SDK3.Avatars.Components;
 
-namespace Ssiloh.VRoidEyeFixter
+namespace Zustuser.VRoidEyeFixter
 {
     /// <summary>
     /// 눈 본마다 fix 오브젝트를 만들고(눈 본의 부모 아래, 같은 위치, 회전 0)

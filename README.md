@@ -25,7 +25,7 @@ VRChat's Eye Look now rotates the fix objects, and the real eye bones only follo
 2. Enter `https://github.com/zustuser/vroid-eye-fixter.git`
 
 **Manual**
-Download this repository and put the folder in your project's `Packages/` folder as `Packages/com.ssiloh.vroid-eye-fixter/`.
+Download this repository and put the folder in your project's `Packages/` folder as `Packages/com.zustuser.vroid-eye-fixter/`.
 
 ## Usage
 1. Open `Tools → VRoid Eye Fixter`. If an avatar is selected in the Hierarchy, it is filled in automatically.
@@ -53,6 +53,6 @@ Running it again is safe: existing fix objects and constraints are reused and re
 - The UI is available in 한국어, 日本語, English and 简体中文. The initial language follows your system language.
 
 ## License
-[Apache License 2.0](LICENSE) © 2026 ssiloh
+[Apache License 2.0](LICENSE) © 2026 zustuser
 
 This package does not include code or assets from other tools. It only uses the Unity API and the VRChat SDK, and you install the VRChat SDK yourself under the VRChat terms.

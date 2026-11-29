@@ -25,7 +25,7 @@ MMD 월드 같은 애니메이션이 눈 본을 직접 움직이면 눈이 위�
 2. `https://github.com/zustuser/vroid-eye-fixter.git` 입력
 
 **직접 설치**
-이 레포를 내려받아 프로젝트의 `Packages/com.ssiloh.vroid-eye-fixter/`에 넣습니다.
+이 레포를 내려받아 프로젝트의 `Packages/com.zustuser.vroid-eye-fixter/`에 넣습니다.
 
 ## 사용법
 1. `Tools → VRoid Eye Fixter`를 엽니다. Hierarchy에서 아바타를 선택해 두면 자동으로 채워집니다.
@@ -52,6 +52,6 @@ MMD 월드 같은 애니메이션이 눈 본을 직접 움직이면 눈이 위�
 - UI는 한국어·日本語·English·简体中文을 지원합니다. 처음 언어는 시스템 언어를 따릅니다.
 
 ## 라이선스
-[Apache License 2.0](LICENSE) © 2026 ssiloh
+[Apache License 2.0](LICENSE) © 2026 zustuser
 
 이 패키지에는 다른 툴의 코드나 에셋이 들어 있지 않습니다. Unity API와 VRChat SDK만 사용하며, VRChat SDK는 VRChat 약관에 따라 각자 설치합니다.

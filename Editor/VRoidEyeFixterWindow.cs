@@ -1,4 +1,4 @@
-// Copyright 2026 ssiloh
+// Copyright 2026 zustuser
 // Licensed under the Apache License, Version 2.0. See LICENSE in the package root.
 
 using System;
@@ -6,7 +6,7 @@ using UnityEditor;
 using UnityEngine;
 using VRC.SDK3.Avatars.Components;
 
-namespace Ssiloh.VRoidEyeFixter
+namespace Zustuser.VRoidEyeFixter
 {
     /// <summary>Tools/VRoid Eye Fixter</summary>
     public class VRoidEyeFixterWindow : EditorWindow

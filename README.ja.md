@@ -25,7 +25,7 @@ MMDワールドなどのアニメーションが目のボーンを直接動か�
 2. `https://github.com/zustuser/vroid-eye-fixter.git` を入力
 
 **手動**
-このリポジトリをダウンロードし、プロジェクトの `Packages/com.ssiloh.vroid-eye-fixter/` に置きます。
+このリポジトリをダウンロードし、プロジェクトの `Packages/com.zustuser.vroid-eye-fixter/` に置きます。
 
 ## 使い方
 1. `Tools → VRoid Eye Fixter` を開きます。Hierarchyでアバターを選択していれば自動で入ります。
@@ -52,6 +52,6 @@ MMDワールドなどのアニメーションが目のボーンを直接動か�
 - UIは 한국어・日本語・English・简体中文 に対応しています。初期言語はシステム言語に合わせます。
 
 ## ライセンス
-[Apache License 2.0](LICENSE) © 2026 ssiloh
+[Apache License 2.0](LICENSE) © 2026 zustuser
 
 このパッケージには他のツールのコードやアセットは含まれていません。Unity API と VRChat SDK のみを使用します。VRChat SDK は VRChat の規約に従って各自でインストールしてください。

@@ -25,7 +25,7 @@
 2. 输入 `https://github.com/zustuser/vroid-eye-fixter.git`
 
 **手动**
-下载本仓库，放到项目的 `Packages/com.ssiloh.vroid-eye-fixter/`。
+下载本仓库，放到项目的 `Packages/com.zustuser.vroid-eye-fixter/`。
 
 ## 使用方法
 1. 打开 `Tools → VRoid Eye Fixter`。如果在 Hierarchy 中选中了模型，会自动填入。
@@ -52,6 +52,6 @@
 - 界面支持 한국어、日本語、English、简体中文。初始语言跟随系统语言。
 
 ## 许可证
-[Apache License 2.0](LICENSE) © 2026 ssiloh
+[Apache License 2.0](LICENSE) © 2026 zustuser
 
 本包不包含其他工具的代码或资源，只使用 Unity API 和 VRChat SDK。VRChat SDK 请按照 VRChat 的条款自行安装。
