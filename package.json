@@ -1,0 +1,17 @@
+{
+  "name": "com.ssiloh.vroid-eye-fixter",
+  "displayName": "VRoid Eye Fixter",
+  "version": "0.1.0",
+  "unity": "2022.3",
+  "description": "Prevents a VRChat avatar's eyes from rolling during MMD playback and similar animations. Adds fix objects + Rotation Constraints to the eye bones and points the Avatar Descriptor's eye bones at the fix objects. Menu: Tools/VRoid Eye Fixter.",
+  "author": {
+    "name": "ssiloh",
+    "url": "https://github.com/ssiloh"
+  },
+  "license": "Apache-2.0",
+  "documentationUrl": "https://github.com/ssiloh/vroid-eye-fixter",
+  "keywords": [ "VRChat", "VRoid", "MMD", "eye", "constraint" ],
+  "vpmDependencies": {
+    "com.vrchat.avatars": ">=3.5.0"
+  }
+}
